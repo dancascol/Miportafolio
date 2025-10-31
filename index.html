@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DanCasCol — Full Stack Developer</title>
+
+  <!-- Google Fonts: Montserrat -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="theme-color" content="#0b0b0d" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <div class="brand">
+        <h1>DanCasCol</h1>
+        <p class="role">Full Stack Developer (Junior)</p>
+      </div>
+
+      <nav class="nav">
+        <a href="#projects">Proyectos</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#about">Sobre mí</a>
+        <a href="#contact" class="btn btn-outline">Contáctame</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h2>Hola, soy <span class="accent">Daniel</span></h2>
+          <p class="lead">
+            Desarrollador Front-End / Full Stack en formación. Me enfoco en crear interfaces limpias y
+            experiencias web con impacto. Busco oportunidades como <strong>Frontend</strong> o <strong>Full Stack Junior</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Ver Proyectos</a>
+            <a href="https://www.linkedin.com/in/danielestebancastelblancope%C3%B1a1998/" target="_blank" class="btn btn-ghost">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <!-- Reemplaza src con tu foto (ruta relativa) -->
+          <img src="./imagen/Foto-perfil.jpg" alt="Foto de perfil" id="profile-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h3 class="section-title">Habilidades</h3>
+        <div class="skills-grid">
+          <div class="skill">
+            <h4>Frontend</h4>
+            <p>HTML • CSS • Responsive • Accesibilidad</p>
+          </div>
+          <div class="skill">
+            <h4>Herramientas</h4>
+            <p>Git • GitHub • VS Code • Terminal</p>
+          </div>
+          <div class="skill">
+            <h4>En progreso</h4>
+            <p>JavaScript • React • Node.js</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section dark-section">
+      <div class="container">
+        <h3 class="section-title">Proyectos</h3>
+        <p class="muted">Tres proyectos bien presentados. (Sustituye con tus repos y demos)</p>
+
+        <div class="projects-grid">
+          <article class="card">
+            <div class="card-img placeholder">LIVE</div>
+            <div class="card-body">
+              <h4>Landing Personal</h4>
+              <p>HTML + CSS — Diseño responsive y UI limpio.</p>
+              <div class="card-links">
+                <a href="#" target="_blank">Demo</a>
+                <a href="#" target="_blank">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img placeholder">APP</div>
+            <div class="card-body">
+              <h4>Dashboard (Mock)</h4>
+              <p>Interfaz tipo admin, prototipo con componentes reutilizables.</p>
+              <div class="card-links">
+                <a href="#" target="_blank">Demo</a>
+                <a href="#" target="_blank">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img placeholder">CODE</div>
+            <div class="card-body">
+              <h4>Proyecto JS</h4>
+              <p>Pequeña app que consume una API — práctica de fetch y DOM.</p>
+              <div class="card-links">
+                <a href="#" target="_blank">Demo</a>
+                <a href="#" target="_blank">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <h3 class="section-title">Sobre mí</h3>
+          <p>
+            Tengo experiencia en back office en telecomunicaciones y estoy
+            en formación continua para convertirme en Full Stack Developer.
+            Me gusta combinar disciplina, música y programación para crear
+            soluciones útiles. Busco un primer rol donde pueda aprender y aportar.
+          </p>
+          <ul class="mini-list">
+            <li>📚 Cursos: HTML, CSS, Git/GitHub</li>
+            <li>🏋️‍♂️ Rutina: constancia y trabajo con objetivos</li>
+          </ul>
+        </div>
+
+        <div class="contact-card" id="contact">
+          <h4>Contacto</h4>
+          <p>Bogotá, Colombia</p>
+          <p>✉️ <a href="mailto:dcastelblancopena@gmail.com">dcastelblancopena@gmail.com</a></p>
+          <p>🔗 <a href="https://github.com/dancascol" target="_blank">github.com/dancascol</a></p>
+          <p>🔗 <a href="https://www.linkedin.com/in/danielestebancastelblancope%C3%B1a1998/" target="_blank">linkedin.com/in/danielestebancastelblancopeña1998</a></p>
+          <a class="btn btn-primary" href="mailto:dcastelblancopena@gmail.com">Enviar correo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Daniel Esteban Castelblanco — Full Stack Developer (junior)</p>
+    </div>
+  </footer>
+
+  <script>
+    // Dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
